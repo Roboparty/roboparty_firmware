@@ -13,6 +13,7 @@ This module contains firmware components and board image build systems required 
 | [roboto_usb2can](./roboto_usb2can) | USB to CAN adapter firmware - provides communication interface between host computer and robot's CAN bus |
 | [orangepi-build](./orangepi-build) | OrangePi board image build system - compiles custom Linux images for RK series boards |
 | [x5-rdk-gen](./x5-rdk-gen) | RP0 X5 image build system - generates firmware images for X5 platforms |
+| [ubuntu-ebf-rk3588](./ubuntu-ebf-rk3588) | LubanCat Series Image Build System - generates firmware images for LubanCat Series |
 
 ## Quick Start
 
@@ -32,6 +33,7 @@ roboparty_firmware/
 ├── orangepi-build/      # OrangePi build system
 │   └── external/cache/sources/bms_daemon/  # BMS daemon (nested)
 ├── x5-rdk-gen/          # X5 RDK generator
+├── ubuntu-ebf-rk3588/   # LubanCat Series image build system
 ├── readme.md            # This file
 └── readme_cn.md         # Chinese documentation
 ```

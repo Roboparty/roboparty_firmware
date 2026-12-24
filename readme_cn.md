@@ -13,6 +13,7 @@
 | [roboto_usb2can](./roboto_usb2can) | USB 转 CAN 适配器固件 - 提供主机与机器人 CAN 总线之间的通信接口 |
 | [orangepi-build](./orangepi-build) | OrangePi 板卡镜像构建系统 - 为 RK 系列板卡编译定制 Linux 镜像 |
 | [x5-rdk-gen](./x5-rdk-gen) | RP0 X5 镜像构建系统 - 为 X5 平台生成固件镜像 |
+| [ubuntu-ebf-rk3588](./ubuntu-ebf-rk3588) | 鲁班猫（LubanCat）系列镜像构建系统 - 为鲁班猫系列生成固件镜像 |
 
 ## 快速开始
 
@@ -34,6 +35,7 @@ roboparty_firmware/
 ├── orangepi-build/      # OrangePi 构建系统
 │   └── external/cache/sources/bms_daemon/  # BMS 守护进程（嵌套）
 ├── x5-rdk-gen/          # X5 RDK 生成器
+├── ubuntu-ebf-rk3588/   # LubanCat 构建系统
 ├── readme.md            # 英文文档
 └── readme_cn.md         # 中文文档
 ```
