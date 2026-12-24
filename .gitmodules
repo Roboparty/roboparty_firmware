@@ -7,3 +7,6 @@
 [submodule "x5-rdk-gen"]
 	path = x5-rdk-gen
 	url = https://github.com/wentywenty/x5-rdk-gen.git
+[submodule "ubuntu-ebf-rk3588"]
+	path = ubuntu-ebf-rk3588
+	url = https://github.com/erd-yunmu/ubuntu-ebf-rk3588.git
